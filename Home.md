@@ -55,7 +55,7 @@ In your project, add `Scheme` in the ```Info.plist`'' file in the ios project ac
 
 ```
 dependencies:
-  appscheme: ^1.0.5
+  appscheme: ^1.0.8
 ```
 
 #### 1、initialize
